@@ -1,0 +1,91 @@
+# Persona 5 Clock Widget - Deutsche Uebersetzung
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: de\n"
+
+# === WOCHENTAGE ===
+msgid "Monday"
+msgstr "Montag"
+
+msgid "Tuesday"
+msgstr "Dienstag"
+
+msgid "Wednesday"
+msgstr "Mittwoch"
+
+msgid "Thursday"
+msgstr "Donnerstag"
+
+msgid "Friday"
+msgstr "Freitag"
+
+msgid "Saturday"
+msgstr "Samstag"
+
+msgid "Sunday"
+msgstr "Sonntag"
+
+# === TAGESZEITEN ===
+msgid "Morning"
+msgstr "Morgen"
+
+msgid "Forenoon"
+msgstr "Vormittag"
+
+msgid "Noon"
+msgstr "Mittag"
+
+msgid "Afternoon"
+msgstr "Nachmittag"
+
+msgid "Evening"
+msgstr "Abends"
+
+msgid "Night"
+msgstr "Nacht"
+
+# === WETTER ===
+msgid "Clear Sky"
+msgstr "Klarer Himmel"
+
+msgid "Cloudy"
+msgstr "Bewölkt"
+
+msgid "Rain"
+msgstr "Regen"
+
+msgid "Snow"
+msgstr "Schnee"
+
+msgid "Fog"
+msgstr "Nebel"
+
+msgid "Thunderstorm"
+msgstr "Gewitter"
+
+# === SETTINGS ===
+msgid "City"
+msgstr "Stadt"
+
+msgid "Latitude"
+msgstr "Breitengrad"
+
+msgid "Longitude"
+msgstr "Längengrad"
+
+msgid "Language"
+msgstr "Sprache"
+
+msgid "German"
+msgstr "Deutsch"
+
+msgid "English"
+msgstr "Englisch"
+
+msgid "Weather Settings"
+msgstr "Wetter-Einstellungen"
+
+msgid "Location"
+msgstr "Standort"

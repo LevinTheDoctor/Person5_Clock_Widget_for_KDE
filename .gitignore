@@ -1,0 +1,28 @@
+# ── macOS ──────────────────────────────────────────────
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# macOS resource forks (the ._filename files)
+._*
+
+# Thumbnails
+._Spotlight-V100
+._Trashes
+
+# ── Fonts (not distributed with this project) ──────────
+# The fonts in widgets/*/contents/fonts/ are NOT included
+# in this repository because they are third-party assets.
+# See FONTS.md for download links and license information.
+widgets/*/contents/fonts/*.otf
+widgets/*/contents/fonts/*.ttf
+widgets/*/contents/fonts/*.woff
+widgets/*/contents/fonts/*.woff2
+
+# ── KDE / Plasma build artefacts ───────────────────────
+*.pyc
+__pycache__/
+
+# ── Docker ─────────────────────────────────────────────
+# (keep Dockerfile & docker-compose.yml, ignore runtime data)
+.docker/

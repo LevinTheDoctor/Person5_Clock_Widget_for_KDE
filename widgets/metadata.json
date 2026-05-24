@@ -1,0 +1,13 @@
+{
+    "KPackageStructure": "Plasma/Applet",
+    "KPlugin": {
+        "Authors": [{ "Name": "Du" }],
+        "Category": "Date and Time",
+        "Description": "Persona 5 Uhr und Kalender",
+        "Icon": "clock",
+        "Id": "org.persona5.clock",
+        "Name": "Persona 5 Clock",
+        "Version": "1.0"
+    },
+    "X-Plasma-API-Minimum-Version": "2.0"
+}

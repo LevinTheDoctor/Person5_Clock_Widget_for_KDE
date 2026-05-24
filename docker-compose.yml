@@ -1,0 +1,20 @@
+services:
+  plasma-dev:
+    build: .
+    
+    volumes:
+      # Mac folder is mounted into the container (live sync)
+      # Changes on Mac = immediately visible in the container
+      - ./widgets:/widgets
+
+    environment:
+      # host.docker.internal = Mac host reachable from inside the container
+      # :0 = first X11 display from XQuartz
+      - DISPLAY=host.docker.internal:0
+
+      # QML should use software rendering (no GPU access in Docker)
+      - QT_XCB_NO_MITSHM=1
+      - LIBGL_ALWAYS_SOFTWARE=1
+
+    # Container does not run as root (cleaner)
+    user: "${UID}:${GID}"
